@@ -1,0 +1,5 @@
+{
+  "name": "Kinetic Shapes Simulator",
+  "description": "A high-performance, interactive 2D physics simulator featuring rotating geometric containers and kinetic particle systems.",
+  "requestFramePermissions": []
+}
